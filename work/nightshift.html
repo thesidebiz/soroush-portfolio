@@ -7,7 +7,7 @@
 <meta name="author" content="Soroush Seif">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Nightshift">
-<meta property="og:description" content="An engine that finds its own work, writes the code and lands it by trust class. 72 runs across 59 nights. 2,012 tests passing. Veto and revert, no approval inbox.">
+<meta property="og:description" content="An engine that finds its own work, writes the code and lands it by trust class. 185 runs across 152 nights. 2,012 tests passing. Veto and revert, no approval inbox.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
 <title>Nightshift · Soroush Seif</title>
 <style>
@@ -231,8 +231,8 @@
   <h1 class="serif">Nightshift: an engine that finds its own work, and the rules it works <em>under</em>.</h1>
   <p class="lede">The human in this one is me. The run starts at 08:23 UTC, which is twenty past one in the morning where I live. By the time I am up it has crawled our site, measured where we stand in search and in AI answers, picked up to three missions, dispatched coding agents to do them, run the gates and either landed the work or left it for me. I read a digest with coffee.</p>
   <div class="metrics">
-    <div class="metric"><b>72</b><span>runs across 59 nights since Jul 11, 2026</span></div>
-    <div class="metric"><b>66</b><span>missions across 18 nights: 29 landed a change, 21 completed without one, 16 staged or unresolved</span></div>
+    <div class="metric"><b>185</b><span>runs across 152 nights since Jul 11, 2026</span></div>
+    <div class="metric"><b>296</b><span>missions across 77 nights: 141 landed a change, 103 completed without one, 52 staged, failed or unresolved</span></div>
     <div class="metric"><b>2,012</b><span>tests passing: 1,414 pytest, 598 node</span></div>
   </div>
 </header>
@@ -310,7 +310,7 @@
   <div class="prose">
     <p>I defined the specification: two audiences with three questions each, four principles, and phase-gated acceptance criteria with a byte budget per route. Each principle earned its place from a recorded failure, and the spec names the failure beside the rule. The trust classes, the budgets, the projection schema and the locked metrics contract are mine.</p>
     <p>I directed the build. Coding agents implemented the spec under those constraints, in their own worktrees, against the same gates the engine uses at night. I reviewed the diffs, ran the suites and rejected what missed. I own what it must do, what it is allowed to do without asking, and whether it did. The unattended landing evidenced here is class A; class B opens a pull request and waits one night of canary, and I merge those myself.</p>
-    <p>The design decision that matters most here is removing the human merge gate rather than keeping it. The first version was an article factory behind a human review step, and between 1 August and 3 September it produced 34 nights, zero published pages and 37 open pull requests, while its own kill gate counted the freeze against it. The gate was not protecting anything. It was the reason nothing shipped. So I replaced it with a change taxonomy, a set of deterministic gates that hold, and a veto. The veto design has run since September 4; of 66 missions, 29 landed a change and 21 completed without one; the sensor graph underneath it has run since July 11.</p>
+    <p>The design decision that matters most here is removing the human merge gate rather than keeping it. The first version was an article factory behind a human review step, and between 1 August and 3 September it produced 34 nights, zero published pages and 37 open pull requests, while its own kill gate counted the freeze against it. The gate was not protecting anything. It was the reason nothing shipped. So I replaced it with a change taxonomy, a set of deterministic gates that hold, and a veto. The veto design has run since September 4; of 296 missions, 141 landed a change and 103 completed without one; the sensor graph underneath it has run since July 11.</p>
   </div>
 </section>
 
@@ -325,7 +325,7 @@
     <a href="mailto:soroushcaa@gmail.com">soroushcaa@gmail.com</a>
     <a href="https://www.linkedin.com/in/soroushseif">linkedin.com/in/soroushseif</a>
   </p>
-  <p class="ident mono">Soroush Seif · AI Systems Lead · Agentic Platforms &amp; Revenue Automation</p>
+  <p class="ident mono">Soroush Seif · AI &amp; Digital Transformation Leader · Operations, Product and Revenue</p>
   <p class="entity">Side is the company I co-founded in Vancouver in 2021. Side Studios, its studio subsidiary, designs and runs client sites and agents (theside.studio). theSide.io is the intelligence platform we built for those clients. Nightshift is the console for our autonomous SEO and AI-visibility engine. Canadian citizen.</p>
 </footer>
 
